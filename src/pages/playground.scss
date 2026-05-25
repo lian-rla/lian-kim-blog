@@ -1,14 +1,144 @@
-.playground-container {
-  display: flex;
-  justify-content: center;
-  padding: 0 20px 40px;
+@use '../styles/variables' as *;
 
-  .playground-iframe {
-    width: 100%;
-    max-width: 1200px;
-    height: 85vh;
-    border: none;
-    border-radius: 12px;
-    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+.playground-wrapper {
+  width: 100%;
+  max-width: $content-max-width;
+  margin: 0 auto;
+  padding: 0 $content-horizontal-padding 60px;
+}
+
+.playground-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.playground-card {
+  border: 1px solid var(--post-card-border-color);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--background-color);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+}
+
+.playground-card-thumbnail {
+  display: block;
+  width: 100%;
+  height: 180px;
+  background: #0f0c29;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.playground-thumbnail-iframe-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.playground-thumbnail-iframe {
+  border: none;
+  transform-origin: top left;
+  pointer-events: none;
+}
+
+.playground-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+
+  .playground-card-thumbnail:hover & {
+    opacity: 1;
+  }
+}
+
+.playground-card-view-btn {
+  padding: 10px 24px;
+  background: white;
+  color: #111;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.playground-card-content {
+  padding: 20px;
+}
+
+.playground-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.playground-tag {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  background: var(--tag-background-color, rgba(128, 128, 128, 0.12));
+  color: var(--secondary-text-color);
+}
+
+.playground-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: var(--primary-text-color);
+}
+
+.playground-card-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--secondary-text-color);
+  margin: 0 0 16px;
+}
+
+.playground-card-links {
+  display: flex;
+  gap: 10px;
+}
+
+.playground-link {
+  padding: 7px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--post-card-border-color);
+  background: none;
+  color: var(--primary-text-color);
+  transition: all 0.2s;
+
+  &:hover {
+    border-color: var(--primary-text-color);
+  }
+
+  &.playground-link-demo {
+    background: var(--primary-text-color);
+    color: var(--background-color);
+    border-color: var(--primary-text-color);
+
+    &:hover {
+      opacity: 0.8;
+    }
   }
 }
