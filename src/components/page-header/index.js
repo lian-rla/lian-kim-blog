@@ -42,6 +42,9 @@ function PageHeader({ siteTitle }) {
               <Link className="link" to="/guestbook">
                 guestbook
               </Link>
+              <Link className="link" to="/playground">
+                playground
+              </Link>
               <PostSearch
                 posts={data.allMarkdownRemark.edges.map(({ node }) => new Post(node, true))}
               />
