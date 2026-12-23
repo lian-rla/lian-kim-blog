@@ -1,5 +1,5 @@
 ---
-title: "2026/12/22 (화) · Python과 첫 만남 — print, 변수, 그리고 BMI 0.0 사건"
+title: "2026/12/22 (화) \nPython과 첫 만남 — print, 변수"
 date: "2026-12-22"
 categories: "AI-Bootcamp"
 author: "lian"

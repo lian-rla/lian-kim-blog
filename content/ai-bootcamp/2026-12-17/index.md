@@ -1,5 +1,5 @@
 ---
-title: "의료데이터 기반 AI·Computer Vision 부트캠프를 시작하며"
+title: "2026/12/17 (목) \n의료데이터 기반 AI Computer Vision 부트캠프를 시작하며"
 date: "2026-12-17"
 categories: "AI-Bootcamp"
 author: "lian"
@@ -18,6 +18,22 @@ author: "lian"
 - PyTorch·OpenCV·YOLO를 활용한 **Classification·Detection·Segmentation** 구현
 - **DICOM 의료영상 전처리** 및 Grad-CAM 등 XAI 기반 결과 해석
 - Streamlit 기반 **AI Prototype** 구현 및 Git·GitHub 팀 협업 경험
+
+## 로드맵
+
+2026.12.17부터 2027.06.11까지, 총 120일 동안 아래 로드맵을 따라 진행된다. 다섯 개의 Part로 나뉘어 있고, Part마다 프로젝트가 하나씩 붙어 있다.
+
+![SeSAC 부트캠프 로드맵](./roadmap.png)
+
+| Part | 기간 | 내용 |
+| --- | :-: | --- |
+| Part.1 기초 다지기 | 12/17 ~ 1/18 | OT, 생성형 AI 기초, Git·GitHub, Python, SQL, 기초 수학·통계 |
+| Part.2 데이터 분석 | 1/19 ~ 1/29 | 데이터 분석·시각화 → **PROJECT ①** 헬스케어 데이터 분석·시각화 |
+| Part.3 머신러닝 | 2/1 ~ 2/26 | 머신러닝 기초·모델평가, 헬스케어 데이터 ML → **PROJECT ②** 헬스케어 머신러닝 예측 |
+| Part.4 딥러닝·Vision AI | 3/2 ~ 4/22 | 생성형 AI 심화, PyTorch, CNN, YOLO, DICOM, 의료영상 AI, 모델 평가·Prototype → **PROJECT ③** 의료영상 Vision AI |
+| Part.5 실무·취업 | 4/23 ~ 6/11 | 창업·서비스 기획, Git 협업 실무 → **BIG PROJECT** 기업연계 최종 프로젝트 → 취업·포트폴리오 |
+
+앞으로 이 블로그의 AI-Bootcamp 글들도 이 로드맵 순서대로 쌓아 갈 예정이다.
 
 ## 커리큘럼
 

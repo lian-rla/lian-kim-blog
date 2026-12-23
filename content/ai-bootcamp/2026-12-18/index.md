@@ -1,5 +1,5 @@
 ---
-title: "2026/12/18 (금) · 생성형 AI 활용 기초와 Claude Code로 할 일 목록 만들기"
+title: "2026/12/18 (금) \n생성형 AI 활용 기초와 Claude Code로 할 일 목록 만들기"
 date: "2026-12-18"
 categories: "AI-Bootcamp"
 author: "lian"
