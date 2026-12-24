@@ -1,5 +1,5 @@
 ---
-title: "2026/12/21 (월) \nGit·GitHub 기초와 첫 커밋, 첫 push"
+title: "2026/12/21 (월) \nGit GitHub 기초와 첫 커밋, 첫 push"
 date: "2026-12-21"
 categories: "AI-Bootcamp"
 author: "lian"
